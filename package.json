@@ -1,0 +1,11 @@
+{
+    "name": "extension",
+    "version": "1.0.0",
+    "description": "Hydro extension module - admin tools",
+    "main": "index.ts",
+    "author": "CQZYM",
+    "license": "AGPL-3.0",
+    "devDependencies": {
+        "hydrooj": "^5.0.0"
+    }
+}
